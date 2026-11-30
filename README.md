@@ -4,6 +4,7 @@
 ![Platform: Linux](https://img.shields.io/badge/platform-Linux-informational)
 ![Built with Rust and Tauri](https://img.shields.io/badge/built%20with-Rust%20%2B%20Tauri-orange)
 [![Latest release](https://img.shields.io/github/v/release/tajbinkhan/deepcool-digital-desktop)](https://github.com/tajbinkhan/deepcool-digital-desktop/releases/latest)
+[![Support me on SupportKori](https://img.shields.io/badge/Support%20me%20on-SupportKori-FFDD00?style=flat-square)](https://www.supportkori.com/tajbinkhanevan)
 
 Control the digital displays of DeepCool CPU coolers and cases on Linux, from a desktop app.
 See live system readings, pick what your device shows, and let it run in the background — including
